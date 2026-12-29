@@ -27,8 +27,8 @@ Open `docs/index.html` in a browser.
 3. In **Settings → Pages**, select **Deploy from a branch**.
 4. Select the repository's main branch and the `/docs` folder.
 
-The public URL will normally be:
-`https://YOUR-GITHUB-USERNAME.github.io/REPOSITORY-NAME/`.
+The public URL will be:
+`https://ntustison.github.io/CV/`.
 
 ## Updating the CV
 
